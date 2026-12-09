@@ -6,7 +6,7 @@ int main() {
   long long tiendien = 0;
   if (k<=50) {
     tiendien +=k * 1678;
-    k -= 0  
+    k -= 0;  
   }else{
     tiendien += 50 * 1678;
     k -= 50;
