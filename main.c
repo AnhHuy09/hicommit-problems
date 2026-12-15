@@ -8,6 +8,6 @@ int main() {
     sum+=i; {
       i++;
     }
-    print("%d", sum);
+    printf("%d", sum);
   return 0;
 }
