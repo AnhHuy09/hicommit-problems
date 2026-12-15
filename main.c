@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-  int i=1;
+  int i=1, n;
   int sum=0;
   scanf("%d", &n);
   while (i<=n) {
