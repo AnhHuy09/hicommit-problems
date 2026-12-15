@@ -4,10 +4,10 @@ int main() {
   int i, n;
   int sum=0;
   scanf("%d", &n);
-  for (i=0 i<n, i++){
-    sum+=i {
+  while (i<=n) {
+    sum=sum+i; {
+      i++;
     }
     print("%d", sum);
-  }
   return 0;
 }
