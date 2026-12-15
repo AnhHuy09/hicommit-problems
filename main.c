@@ -1,11 +1,11 @@
 #include <stdio.h>
 
 int main() {
-  int i, n;
+  int i=1;
   int sum=0;
   scanf("%d", &n);
   while (i<=n) {
-    sum=sum+i; {
+    sum= sum+i; {
       i++;
     }
     print("%d", sum);
