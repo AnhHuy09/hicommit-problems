@@ -18,7 +18,7 @@ int main() {
   }else if (diem <= 4.0){
     printf ("D");
   }else{
-    printf("F")
+    printf("F");
   }
   
   return 0;
