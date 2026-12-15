@@ -5,7 +5,7 @@ int main() {
   int sum=0;
   scanf("%d", &n);
   while (i<=n) {
-    sum+=i; {
+    sum+=i;
       i++;
     }
     printf("%d", sum);
