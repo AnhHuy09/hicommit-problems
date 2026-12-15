@@ -6,7 +6,7 @@
     return 1;
   }
   if (abs > 3){
-    printf("FAIL_SUBJECT");
+    printf("FAIL_ATTENDANCE");
   }else if (min < 4.0){
     printf("FAIL_SUBJECT");
   }else if (gpa >= 8.0 && min >= 7.0){
