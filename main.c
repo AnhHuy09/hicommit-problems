@@ -2,7 +2,7 @@
   int main() {
   int abs;
   float gpa, min;
-  scanf("%f %f %d", &gpa, &min, &abs) !=3){
+  if (scanf("%f %f %d", &gpa, &min, &abs) != 3) {
     return 1;
   }
   if (abs > 3){
