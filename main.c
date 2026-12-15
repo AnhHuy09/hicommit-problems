@@ -2,7 +2,7 @@
 
 int main() {
   float diem;
-  scanf("%f", &dtb) != 1) {
+  scanf("%f", &diem){
   }
   if (diem >= 9.0){
     printf ("A");
