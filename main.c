@@ -5,8 +5,9 @@ int main() {
   scanf("%d", &n);
   if (n<2){
     printf("NO");
+    return 0;
   }
-  while (i<=n/2){
+  while (i<n/2){
     if(n%i==0){
       dem++;
     }
