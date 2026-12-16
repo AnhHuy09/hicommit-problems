@@ -3,6 +3,9 @@
 int main() {
   int n, i = 2,dem =0;
   scanf("%d", &n);
+  if (n<2){
+    printf("NO");
+  }
   while (i<=n/2){
     if(n%i==0){
       dem++;
