@@ -7,6 +7,7 @@ int main() {
     if(n%i==0){
       dem++;
     }
+    i++
   }
   if(dem==0){
     printf("YES");
