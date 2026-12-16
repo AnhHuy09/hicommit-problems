@@ -7,7 +7,7 @@ int main() {
      printf("n");
   }
   for(j = 0; j < n; j++){
-      printf("m")
+      printf("m");
     }
   return 0;
 }
